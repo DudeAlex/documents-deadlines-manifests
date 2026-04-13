@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "feature": "document_import_prompt",
+  "recommendedVersion": 1,
+  "lockedParserContractVersion": 1,
+  "productInstructions": "Please convert the document information I give you into strict import-ready text only.\n\nOnly include fields you know.\n\nPrefer exact field names and omit guesses.",
+  "summary": "Tighter wording for stricter import output.",
+  "publishedAt": "2026-04-11T00:00:00Z"
+}
